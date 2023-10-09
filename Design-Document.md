@@ -85,6 +85,3 @@ In my model new limit orders are submitted normally distributed around the best 
 At each timestep 0 or more market orders are placed. For all these orders the quantity is selected randomly from a normal distribution.
 
 At each timestep 0 or more of the limit orders are cancelled. The probability of an order being cancelled at a given timestep is a function of the balance of bid and ask orders, the total number of orders, and the distance of the bid/ask from the respective bid/ask.
-
-## 3. Data Model
-## 4. Testing
